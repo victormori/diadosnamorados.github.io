@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Álbum de Amor ❤️</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts Background Container -->
+    <div id="hearts-container"></div>
+
+    <!-- MAIN APP CONTAINER -->
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <span class="hero-badge">12 de Junho • Nosso Dia</span>
+                <h1 class="hero-title">Feliz dia dos Namorados, meu amor!</h1>
+                <p class="hero-subtitle">Um cantinho especial para celebrar cada segundo ao seu lado.</p>
+                <div class="hero-scroll-btn" id="start-journey-btn">
+                    <span>Ver Nossas Fotos</span>
+                    <svg viewBox="0 0 24 24" class="arrow-down-icon">
+                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHOTO BOARD SECTION -->
+        <section id="photo-album" class="photo-album-section">
+            <h2 class="section-title">Nossas Memórias</h2>
+            <p class="section-subtitle">.</p>
+
+            <!-- Polaroid Grid / Board -->
+            <div class="polaroid-board" id="polaroid-board">
+                
+                <!-- 
+                  COMO ADICIONAR SUAS FOTOS:
+                  Duplique o bloco abaixo e troque o "src" para o caminho da sua foto local.
+                  Exemplo: <img src="imagens/foto1.jpg" alt="Foto">
+                -->
+                
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto1.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto2.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto3.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto4.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto5.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <div class="polaroid-img-wrap">
+                        <img src="/imagens/foto6.jpeg" alt="Foto">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LOVE LETTER SECTION -->
+        <section id="love-letter" class="love-letter-section">
+            <h2 class="section-title">Uma Cartinha pra você, meu bem</h2>
+            <p class="section-subtitle">Clique no envelope para ler</p>
+            
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-pocket"></div>
+                    <div class="letter" id="letter">
+                        <div class="letter-inner">
+                            <span class="letter-salutation">Meu Amor,</span>
+                            <p class="letter-paragraph">
+                                Hoje é o Dia dos Namorados e,sim amor, é o nosso terceiro dia dos namorados, e dessa vez eu decidi fazer uma coisa diferente de uma cartinhas a mão, decidi fazer um site eu espero que você tenha gostado muitoooo.
+                            </p>
+                            <p class="letter-paragraph">
+                                Eu quero agradecer por cada risada, por cada abraço, e por ser meu porto seguro. Você faz a vida ser bonita, colorida e cheia de felicidades. 
+                            </p>
+                            <p class="letter-paragraph">
+                                Que esse seja um momento especial de muitos outros que ainda virão, que a gente consiga continuar construindo mémorias incríveis juntos, meu amor.
+                            </p>
+                            <p class="letter-paragraph">
+                                Eu te amo muito, meu amor. ❤️
+                            </p>
+                            <span class="letter-signature">Assinado pelo amor da sua vida.</span>
+                        </div>
+                    </div>
+                    <div class="envelope-heart" id="envelope-heart">❤️</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Fechar Imagem">&times;</button>
+        <div class="lightbox-content">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Foto ampliada">
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+   
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
